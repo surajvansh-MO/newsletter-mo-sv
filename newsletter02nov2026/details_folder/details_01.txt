@@ -1,0 +1,1485 @@
+/* Group 1562105548 */
+
+position: absolute;
+width: 1920px;
+height: 2624px;
+
+
+
+/* NO follow up */
+
+position: absolute;
+width: 1920px;
+height: 2624px;
+
+background: #FFFFFF;
+
+
+/* Frame 2147228819 */
+
+position: absolute;
+height: 812px;
+left: 0px;
+right: 0px;
+top: 0px;
+
+background: #FEF8F4;
+
+
+/* Frame 2147225177 */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: center;
+padding: 0px;
+gap: 43px;
+
+position: absolute;
+width: 1469px;
+height: 320.54px;
+left: 225.5px;
+top: 75.73px;
+
+
+
+/* Group 6 */
+
+width: 403.75px;
+height: 73.17px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Vector */
+
+position: absolute;
+left: 40.89%;
+right: 54.6%;
+top: 0%;
+bottom: 97.05%;
+
+background: #5F6062;
+
+
+/* Vector */
+
+position: absolute;
+left: 36.26%;
+right: 36.26%;
+top: 4.03%;
+bottom: 77.17%;
+
+background: #5F6062;
+
+
+/* Vector */
+
+position: absolute;
+left: 45.87%;
+right: 49.79%;
+top: 0.54%;
+bottom: 79.59%;
+
+background: #F7934D;
+
+
+/* Vector */
+
+position: absolute;
+left: 47.63%;
+right: 51.49%;
+top: 7.25%;
+bottom: 86.3%;
+
+background: #F7934D;
+
+
+/* Vector */
+
+position: absolute;
+left: 48.8%;
+right: 50.38%;
+top: 0.54%;
+bottom: 93.82%;
+
+background: #4D9965;
+
+
+/* Vector */
+
+position: absolute;
+left: 48.92%;
+right: 49.85%;
+top: 2.95%;
+bottom: 93.02%;
+
+background: #9BCE7A;
+
+
+/* Frame 2147225176 */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: center;
+padding: 0px;
+gap: 10px;
+
+width: 1469px;
+height: 204.37px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Missed the logistics DPDP webinar? */
+
+width: 1469px;
+height: 116px;
+
+font-family: 'Sora';
+font-style: normal;
+font-weight: 600;
+font-size: 80px;
+line-height: 116px;
+/* identical to box height, or 145% */
+display: flex;
+align-items: center;
+text-align: center;
+
+color: #EB5424;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Watch the recording */
+
+width: 1469px;
+height: 78.37px;
+
+font-family: 'Sora';
+font-style: normal;
+font-weight: 500;
+font-size: 51px;
+line-height: 112px;
+/* or 220% */
+display: flex;
+align-items: center;
+text-align: center;
+
+color: #2D2D2D;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Frame 2147228820 */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: center;
+padding: 0px;
+gap: 110px;
+
+position: absolute;
+width: 1682.1px;
+height: 1790.32px;
+left: 131.9px;
+top: 445px;
+
+
+
+/* Frame 2147228819 */
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 88px 117px 88px 72px;
+gap: 90px;
+
+width: 1682.1px;
+height: 1056.32px;
+
+background: #FFFFFF;
+border: 2.06138px solid #E4E4F1;
+box-shadow: 0px 20.6138px 175.848px 24.0215px rgba(156, 153, 204, 0.2);
+border-radius: 45.6775px;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Frame 2147225181 */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+gap: 31px;
+
+width: 1491px;
+height: 450px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Hi [First Name], */
+
+width: 322px;
+height: 59px;
+
+font-family: 'Poppins SemiBold';
+font-style: normal;
+font-weight: 600;
+font-size: 39px;
+line-height: 150%;
+/* identical to box height, or 58px */
+display: flex;
+align-items: center;
+letter-spacing: 0.02em;
+
+color: #242424;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Frame 2147225180 */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+gap: 26px;
+
+width: 1491px;
+height: 360px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Couldn’t join us live? You can now watch Every Shipment Carries Personal Data: DPDP Readiness for Logistics.Explore how personal data moves across logistics operations, including rider apps, delivery records, and carrier networks, and discover a practical 90-day readiness plan. */
+
+width: 1491px;
+height: 360px;
+
+font-family: 'Poppins';
+font-style: normal;
+font-weight: 400;
+font-size: 40px;
+line-height: 150%;
+/* or 60px */
+display: flex;
+align-items: center;
+
+color: #444444;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Frame 1618873296 */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+padding: 42.3774px 59.1312px;
+gap: 9.86px;
+
+width: 1513.76px;
+height: 336.2px;
+
+background: #FEF8F4;
+border: 1.97104px solid #FFD6C0;
+border-radius: 25.6235px;
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Frame 2147228821 */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 0px;
+gap: 193px;
+
+width: 1366px;
+height: 251.45px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Frame 1618873300 */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: flex-start;
+padding: 0px;
+gap: 36.46px;
+
+width: 490px;
+height: 192.02px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Frame 1618873300 */
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+padding: 29.0672px 29.9481px;
+gap: 8.81px;
+
+width: 192.02px;
+height: 192.02px;
+
+background: #FFFFFF;
+border: 0.868072px solid #FFD6C0;
+box-shadow: 0px 13.0211px 40.7994px 7.81265px rgba(1, 26, 100, 0.08);
+border-radius: 26.4248px;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Webinar */
+
+width: 127.28px;
+height: 127.28px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Layer_18 */
+
+position: absolute;
+left: 3.44%;
+right: 3.44%;
+top: 8.26%;
+bottom: 8.25%;
+
+
+
+/* Vector */
+
+position: absolute;
+left: 6.56%;
+right: 6.56%;
+top: 8.26%;
+bottom: 23.67%;
+
+/* Icon/Icon Grey */
+background: #5B5B5B;
+
+
+/* Vector */
+
+position: absolute;
+left: 3.44%;
+right: 3.44%;
+top: 86.12%;
+bottom: 8.25%;
+
+/* Icon/Icon Grey */
+background: #5B5B5B;
+
+
+/* Vector 6840 */
+
+position: absolute;
+left: 36.99%;
+right: 29.48%;
+top: 24.88%;
+bottom: 40.3%;
+
+border: 8.48533px solid #EB5424;
+border-radius: 2.23704px;
+
+
+/* Frame 1618873299 */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+gap: 23px;
+
+width: 262px;
+height: 192.02px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Access the Recording */
+
+width: 262px;
+height: 102px;
+
+font-family: 'Poppins';
+font-style: normal;
+font-weight: 400;
+font-size: 45.334px;
+line-height: 112%;
+/* or 51px */
+display: flex;
+align-items: center;
+letter-spacing: 0.02em;
+
+color: #555555;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Frame 1618873298 */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 15.7683px;
+gap: 4.93px;
+
+width: 241.94px;
+height: 67.02px;
+
+background: #EB5424;
+border-radius: 11.8262px;
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Know More */
+
+width: 170px;
+height: 33px;
+
+font-family: 'Poppins';
+font-style: normal;
+font-weight: 500;
+font-size: 29.5656px;
+line-height: 112%;
+/* or 33px */
+display: flex;
+align-items: center;
+letter-spacing: 0.02em;
+
+color: #FFFFFF;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* arrow-right-s-line 1 */
+
+width: 35.48px;
+height: 35.48px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Vector */
+
+position: absolute;
+left: 34.25%;
+right: 33.34%;
+top: 23.5%;
+bottom: 23.47%;
+
+background: #FFFFFF;
+
+
+/* Line 1501 */
+
+width: 251.45px;
+height: 0px;
+
+border: 1.97104px solid #EB5424;
+transform: rotate(90deg);
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Frame 1618873301 */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: flex-start;
+padding: 0px;
+gap: 36.46px;
+
+width: 490px;
+height: 192.02px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+flex-grow: 0;
+
+
+/* Frame 1618873297 */
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+padding: 29.0672px 29.9481px;
+gap: 8.81px;
+
+width: 192.02px;
+height: 192.02px;
+
+background: #FFFFFF;
+border: 0.868072px solid #FFD6C0;
+box-shadow: 0px 13.0211px 40.7994px 7.81265px rgba(1, 26, 100, 0.08);
+border-radius: 26.4248px;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* resource */
+
+width: 130.39px;
+height: 127.28px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Group */
+
+position: absolute;
+left: 14.47%;
+right: 14.47%;
+top: 7.05%;
+bottom: 7.05%;
+
+
+
+/* Group 1562100850 */
+
+position: absolute;
+width: 92.67px;
+height: 109.33px;
+left: 18.86px;
+top: 8.98px;
+
+
+
+/* Vector */
+
+position: absolute;
+left: 14.47%;
+right: 14.47%;
+top: 7.05%;
+bottom: 7.05%;
+
+/* Icon/Icon Grey */
+background: #5B5B5B;
+/* Icon/Icon Grey */
+border: 2.2824px solid #5B5B5B;
+
+
+/* Vector */
+
+position: absolute;
+left: 41.93%;
+right: 26.25%;
+top: 51.81%;
+bottom: 45.33%;
+
+/* Icon/Icon Orange */
+background: #EB5424;
+/* Icon/Icon Orange */
+border: 2.2824px solid #EB5424;
+
+
+/* Vector */
+
+position: absolute;
+left: 41.93%;
+right: 26.25%;
+top: 62.57%;
+bottom: 34.57%;
+
+/* Icon/Icon Orange */
+background: #EB5424;
+/* Icon/Icon Orange */
+border: 2.2824px solid #EB5424;
+
+
+/* Vector */
+
+position: absolute;
+left: 41.93%;
+right: 26.25%;
+top: 73.32%;
+bottom: 23.81%;
+
+/* Icon/Icon Orange */
+background: #EB5424;
+/* Icon/Icon Orange */
+border: 2.2824px solid #EB5424;
+
+
+/* Frame 1618873299 */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+gap: 23px;
+
+width: 256.24px;
+height: 192.02px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Access the Resources */
+
+width: 256.24px;
+height: 102px;
+
+font-family: 'Poppins';
+font-style: normal;
+font-weight: 400;
+font-size: 45.334px;
+line-height: 112%;
+/* or 51px */
+display: flex;
+align-items: center;
+letter-spacing: 0.02em;
+
+color: #555555;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Frame 1618873298 */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 15.7683px;
+gap: 4.93px;
+
+width: 241.94px;
+height: 67.02px;
+
+background: #EB5424;
+border-radius: 11.8262px;
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Know More */
+
+width: 170px;
+height: 33px;
+
+font-family: 'Poppins';
+font-style: normal;
+font-weight: 500;
+font-size: 29.5656px;
+line-height: 112%;
+/* or 33px */
+display: flex;
+align-items: center;
+letter-spacing: 0.02em;
+
+color: #FFFFFF;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* arrow-right-s-line 1 */
+
+width: 35.48px;
+height: 35.48px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Vector */
+
+position: absolute;
+left: 34.26%;
+right: 33.33%;
+top: 23.5%;
+bottom: 23.47%;
+
+background: #FFFFFF;
+
+
+/* close */
+
+width: 1682.1px;
+height: 394px;
+
+background: #0B0D12;
+border-radius: 50px;
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Frame 1562101501 */
+
+position: absolute;
+width: 3698.37px;
+height: 2604.6px;
+left: -950.78px;
+top: -864.78px;
+
+
+
+/* Ellipse 9220 */
+
+position: absolute;
+height: 703px;
+left: 57.78px;
+right: 2064.59px;
+top: 1143.78px;
+
+background: #EB5424;
+opacity: 0.6;
+filter: blur(186.635px);
+
+
+/* Frame 1562101491 */
+
+position: absolute;
+width: 1858.41px;
+height: 1688.07px;
+left: 919.98px;
+top: 916.54px;
+
+
+
+/* Union */
+
+position: absolute;
+height: 1653.04px;
+left: 0px;
+right: 38.56px;
+top: -176.93px;
+
+background: linear-gradient(180deg, rgba(255, 255, 255, 0) 12.23%, rgba(43, 43, 50, 0.51) 40.77%);
+
+
+/* Vector */
+
+position: absolute;
+height: 1653.04px;
+left: 0px;
+right: 38.56px;
+top: -176.93px;
+
+border: 1.0317px solid #FFFFFF;
+
+
+/* Ellipse 9221 */
+
+position: absolute;
+height: 703px;
+left: 1757.78px;
+right: 364.59px;
+top: 254.78px;
+
+background: #EB5424;
+opacity: 0.6;
+filter: blur(186.635px);
+
+
+/* Frame 2147225335 */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 0px;
+gap: 123px;
+
+position: absolute;
+width: 1503.96px;
+height: 294px;
+left: calc(50% - 1503.96px/2 - 0.38px);
+top: calc(50% - 294px/2);
+
+
+
+/* Frame 2147228822 */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: flex-start;
+padding: 0px;
+gap: 19px;
+
+width: 882px;
+height: 193px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Heading 3 */
+
+width: 779px;
+height: 34px;
+
+font-family: 'Sora';
+font-style: normal;
+font-weight: 400;
+font-size: 34px;
+line-height: 82px;
+/* or 242% */
+display: flex;
+align-items: center;
+
+color: #FFFFFF;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Heading 4 */
+
+width: 882px;
+height: 140px;
+
+font-family: 'Sora';
+font-style: normal;
+font-weight: 700;
+font-size: 55px;
+line-height: 70px;
+/* or 127% */
+
+color: #FFFFFF;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Line 1517 */
+
+width: 294px;
+height: 0px;
+
+transform: rotate(-90deg);
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* button 1920 Canvas */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 24px 81px;
+gap: 10px;
+
+width: 375.96px;
+height: 101px;
+
+background: #EB5424;
+border-radius: 22.7645px;
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+flex-grow: 0;
+
+
+/* Icon */
+
+display: none;
+width: 45.53px;
+height: 45.53px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Frame 2147225337 */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 0px;
+gap: 14.44px;
+
+width: 213.96px;
+height: 53px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Book Now */
+
+width: 154px;
+height: 53px;
+
+font-family: 'Sora';
+font-style: normal;
+font-weight: 600;
+font-size: 28.9952px;
+line-height: 52px;
+/* identical to box height, or 181% */
+display: flex;
+align-items: center;
+
+color: #FFFFFF;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Icon */
+
+width: 45.53px;
+height: 45.53px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Icon */
+
+position: absolute;
+left: 0%;
+right: 0%;
+top: 0%;
+bottom: 0%;
+
+
+
+/* Bounding box */
+
+position: absolute;
+left: 0%;
+right: 0%;
+top: 0%;
+bottom: 0%;
+
+background: #D9D9D9;
+
+
+/* arrow_forward */
+
+position: absolute;
+left: 16.67%;
+right: 16.67%;
+top: 16.66%;
+bottom: 16.67%;
+
+background: #FFFFFF;
+
+
+/* Frame 2147227205 */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+padding: 0px;
+gap: 10px;
+
+width: 1682px;
+height: 120px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+flex-grow: 0;
+
+
+/* Best Regards,Team miniOrange */
+
+width: 1682px;
+height: 120px;
+
+font-family: 'Poppins';
+font-style: normal;
+font-weight: 400;
+font-size: 40px;
+line-height: 150%;
+/* or 60px */
+display: flex;
+align-items: center;
+
+color: #444444;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Footer */
+
+position: absolute;
+height: 321.74px;
+left: 0px;
+right: 0px;
+top: 2302px;
+
+background: #16120F;
+
+
+/* Container */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+
+position: absolute;
+width: 408.06px;
+height: 132px;
+left: 115.2px;
+top: 95.74px;
+
+
+
+/* MoLogo */
+
+width: 371.1px;
+height: 67.2px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Vector */
+
+position: absolute;
+left: 16.82%;
+right: 66.78%;
+top: 0%;
+bottom: 87.06%;
+
+background: #FFFFFF;
+
+
+/* Vector */
+
+position: absolute;
+left: 0%;
+right: 0.13%;
+top: 17.64%;
+bottom: 0.05%;
+
+background: #FFFFFF;
+
+
+/* Vector */
+
+position: absolute;
+left: 34.93%;
+right: 49.32%;
+top: 2.36%;
+bottom: 10.62%;
+
+background: #F7934D;
+
+
+/* Vector */
+
+position: absolute;
+left: 41.32%;
+right: 55.49%;
+top: 31.76%;
+bottom: 40.01%;
+
+background: #F7934D;
+
+
+/* Vector */
+
+position: absolute;
+left: 45.57%;
+right: 51.45%;
+top: 2.36%;
+bottom: 72.94%;
+
+background: #4D9965;
+
+
+/* Vector */
+
+position: absolute;
+left: 46%;
+right: 49.53%;
+top: 12.94%;
+bottom: 69.42%;
+
+background: #9BCE7A;
+
+
+/* Container */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 21.6px 0px 0px;
+
+width: 408.06px;
+height: 64.8px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Reach out to us anytime */
+
+width: 415px;
+height: 41px;
+
+font-family: 'Sora';
+font-style: normal;
+font-weight: 400;
+font-size: 26.4px;
+line-height: 41px;
+/* identical to box height, or 155% */
+letter-spacing: 1.584px;
+text-transform: uppercase;
+
+color: #FFFFFF;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Container */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: flex-start;
+padding: 0px;
+gap: 39.6px;
+
+position: absolute;
+width: 532.8px;
+height: 151.2px;
+left: 1342.8px;
+top: 85px;
+
+
+
+/* SocialLink */
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 0px;
+
+width: 151.2px;
+height: 151.2px;
+
+border: 2.88px solid rgba(255, 255, 255, 0.16);
+border-radius: 43.2px;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* App */
+
+width: 64.8px;
+height: 64.8px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Vector */
+
+position: absolute;
+left: 12.5%;
+right: 12.5%;
+top: 12.5%;
+bottom: 12.5%;
+
+border: 4.59px solid #FFFFFF;
+
+
+/* Vector */
+
+position: absolute;
+left: 12.5%;
+right: 12.5%;
+top: 12.5%;
+bottom: 12.5%;
+
+border: 4.59px solid #FFFFFF;
+
+
+/* SocialLink */
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 0px;
+
+width: 151.2px;
+height: 151.2px;
+
+border: 2.88px solid rgba(255, 255, 255, 0.16);
+border-radius: 43.2px;
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* App */
+
+width: 64.8px;
+height: 64.8px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Vector */
+
+position: absolute;
+left: 20.83%;
+right: 8.84%;
+top: 15.08%;
+bottom: 16.67%;
+
+background: #FFFFFF;
+
+
+/* SocialLink */
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 0px;
+
+width: 151.2px;
+height: 151.2px;
+
+border: 2.88px solid rgba(255, 255, 255, 0.16);
+border-radius: 43.2px;
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+flex-grow: 0;
+
+
+/* App */
+
+width: 64.8px;
+height: 64.8px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Vector */
+
+position: absolute;
+left: 31.24%;
+right: 29.17%;
+top: 22.92%;
+bottom: 8.33%;
+
+background: #FFFFFF;
