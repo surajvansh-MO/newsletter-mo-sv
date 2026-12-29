@@ -4164,3 +4164,1266 @@ flex: none;
 order: 1;
 align-self: stretch;
 flex-grow: 0;
+
+
+
+----------------------------
+
+
+/* Frame 2147229601 */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+gap: 31px;
+
+position: absolute;
+width: 1215.44px;
+height: 659.72px;
+left: 71px;
+top: 84px;
+
+
+
+/* Frame 2147229593 */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+gap: 24px;
+
+width: 1215.44px;
+height: 442.17px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Frame 2147229592 */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+gap: 21px;
+
+width: 1215.44px;
+height: 352.17px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Frame 2147225314 */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: flex-end;
+padding: 0px;
+gap: 41.56px;
+
+width: 465.99px;
+height: 99.2px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Frame 2147223878 */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 0px;
+gap: 13.21px;
+
+width: 465.99px;
+height: 99.2px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Group 1261166923 */
+
+width: 85.91px;
+height: 99.2px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Group 1261166919 */
+
+position: absolute;
+width: 85.91px;
+height: 99.2px;
+left: 0px;
+top: 0px;
+
+
+
+/* Group 1261165451 */
+
+position: absolute;
+width: 85.91px;
+height: 99.2px;
+left: 0px;
+top: 0px;
+
+
+
+/* Group 1261162543 */
+
+position: absolute;
+width: 85.91px;
+height: 99.2px;
+left: 0px;
+top: 0px;
+
+
+
+/* Subtract */
+
+position: absolute;
+width: 80.87px;
+height: 12.74px;
+left: 2.59px;
+top: 52.97px;
+
+background: #E6BE2F;
+border: 5.59417px solid #F7C723;
+
+
+/* Ellipse 8736 */
+
+position: absolute;
+width: 80.87px;
+height: 14.22px;
+left: 2.59px;
+top: 51.48px;
+
+background: rgba(217, 217, 217, 0.4);
+
+
+/* Ellipse 8737 */
+
+position: absolute;
+width: 61.25px;
+height: 11.54px;
+left: 12.45px;
+top: 50.59px;
+
+background: #D9D9D9;
+
+
+/* Polygon 188 */
+
+box-sizing: border-box;
+
+position: absolute;
+width: 85.91px;
+height: 99.2px;
+left: 0px;
+top: 0px;
+
+background: #162051;
+border: 2.4863px solid #FFCB20;
+
+
+/* Subtract */
+
+position: absolute;
+width: 80.87px;
+height: 12.74px;
+left: 2.59px;
+top: 52.97px;
+
+background: #E6BE2F;
+border: 3.10787px solid #172455;
+
+
+/* Ellipse 8736 */
+
+position: absolute;
+width: 80.87px;
+height: 14.22px;
+left: 2.59px;
+top: 51.48px;
+
+background: rgba(217, 217, 217, 0.4);
+
+
+/* Ellipse 8737 */
+
+position: absolute;
+width: 61.25px;
+height: 11.54px;
+left: 12.45px;
+top: 50.59px;
+
+background: #D9D9D9;
+
+
+/* Star 9 */
+
+position: absolute;
+width: 5.65px;
+height: 5.65px;
+left: 75.11px;
+top: 20.11px;
+
+background: #528DD9;
+border-radius: 0.123818px;
+transform: rotate(15deg);
+
+
+/* Star 10 */
+
+position: absolute;
+width: 5.65px;
+height: 5.65px;
+left: 4.66px;
+top: 20.11px;
+
+background: #528DD9;
+border-radius: 0.123818px;
+transform: matrix(-0.97, 0.26, 0.26, 0.97, 0, 0);
+
+
+/* Mask group */
+
+position: absolute;
+width: 76.34px;
+height: 73.64px;
+left: 4.83px;
+top: 20.12px;
+
+
+
+/* Polygon 185 */
+
+box-sizing: border-box;
+
+position: absolute;
+width: 76.34px;
+height: 73.64px;
+left: 4.83px;
+top: 20.12px;
+
+background: #F25822;
+
+
+/* Group 1261162537 */
+
+position: absolute;
+width: 158.33px;
+height: 159.64px;
+left: -36.33px;
+top: 13.66px;
+
+
+
+/* Ellipse 8735 */
+
+position: absolute;
+width: 158.33px;
+height: 158.08px;
+left: -36.33px;
+top: 15.21px;
+
+background: #1F4B7A;
+
+
+/* Ellipse 8734 */
+
+position: absolute;
+width: 112.18px;
+height: 111.93px;
+left: -13.25px;
+top: 38.28px;
+
+background: #295C9E;
+
+
+/* Ellipse 8733 */
+
+position: absolute;
+width: 76.83px;
+height: 76.59px;
+left: 4.41px;
+top: 55.95px;
+
+background: #497AC0;
+
+
+/* Ellipse 8732 */
+
+position: absolute;
+width: 39.03px;
+height: 38.78px;
+left: 23.32px;
+top: 74.85px;
+
+background: #528DD9;
+
+
+/* Subtract */
+
+position: absolute;
+width: 22.34px;
+height: 3.51px;
+left: 31.67px;
+top: 13.66px;
+
+background: #D9D9D9;
+
+
+/* Ellipse 8736 */
+
+position: absolute;
+width: 22.34px;
+height: 3.93px;
+left: 31.67px;
+top: 13.24px;
+
+background: rgba(217, 217, 217, 0.4);
+
+
+/* Ellipse 8737 */
+
+position: absolute;
+width: 16.94px;
+height: 3.19px;
+left: 34.38px;
+top: 12.99px;
+
+background: #D9D9D9;
+
+
+/* Star 11 */
+
+position: absolute;
+width: 5.65px;
+height: 5.65px;
+left: 9.96px;
+top: 33.27px;
+
+background: #FFE8BF;
+border-radius: 0.123818px;
+transform: matrix(-1, 0, 0, 1, 0, 0);
+
+
+/* Star 12 */
+
+position: absolute;
+width: 4.79px;
+height: 4.79px;
+left: 60.63px;
+top: 69.34px;
+
+background: #FFE8BF;
+border-radius: 0.123818px;
+transform: matrix(-1, 0, 0, 1, 0, 0);
+
+
+/* Subtract */
+
+position: absolute;
+width: 80.87px;
+height: 12.74px;
+left: 2.59px;
+top: 53.02px;
+
+background: #FFE8BF;
+
+
+/* Ellipse 8736 */
+
+position: absolute;
+width: 80.87px;
+height: 14.22px;
+left: 2.59px;
+top: 51.54px;
+
+background: rgba(217, 217, 217, 0.4);
+
+
+/* Ellipse 8737 */
+
+position: absolute;
+width: 61.25px;
+height: 11.54px;
+left: 12.45px;
+top: 50.66px;
+
+background: #D9D9D9;
+
+
+/* Subtract */
+
+position: absolute;
+width: 44.95px;
+height: 44.67px;
+left: 20.52px;
+top: 31.72px;
+
+background: #FFE8BF;
+
+
+/* Group */
+
+position: absolute;
+width: 66.09px;
+height: 14.05px;
+left: 10.44px;
+top: 12.26px;
+
+
+
+/* I */
+
+position: absolute;
+width: 2.53px;
+height: 9.5px;
+left: 10.44px;
+top: 16.18px;
+
+font-family: 'Barlow';
+font-style: normal;
+font-weight: 700;
+font-size: 8.20478px;
+line-height: 10px;
+/* identical to box height */
+
+color: #FFCB20;
+
+transform: rotate(-15.57deg);
+
+
+/* D */
+
+position: absolute;
+width: 5.07px;
+height: 9.5px;
+left: 13.46px;
+top: 14.84px;
+
+font-family: 'Barlow';
+font-style: normal;
+font-weight: 700;
+font-size: 8.20478px;
+line-height: 10px;
+/* identical to box height */
+
+color: #FFCB20;
+
+transform: rotate(-13.51deg);
+
+
+/* E */
+
+position: absolute;
+width: 5.07px;
+height: 9.5px;
+left: 18.7px;
+top: 13.83px;
+
+font-family: 'Barlow';
+font-style: normal;
+font-weight: 700;
+font-size: 8.20478px;
+line-height: 10px;
+/* identical to box height */
+
+color: #FFCB20;
+
+transform: rotate(-10.96deg);
+
+
+/* N */
+
+position: absolute;
+width: 5.7px;
+height: 9.5px;
+left: 23.75px;
+top: 13.02px;
+
+font-family: 'Barlow';
+font-style: normal;
+font-weight: 700;
+font-size: 8.20478px;
+line-height: 10px;
+/* identical to box height */
+
+color: #FFCB20;
+
+transform: rotate(-8.35deg);
+
+
+/* T */
+
+position: absolute;
+width: 5.07px;
+height: 9.5px;
+left: 29.33px;
+top: 12.56px;
+
+font-family: 'Barlow';
+font-style: normal;
+font-weight: 700;
+font-size: 8.20478px;
+line-height: 10px;
+/* identical to box height */
+
+color: #FFCB20;
+
+transform: rotate(-5.73deg);
+
+
+/* I */
+
+position: absolute;
+width: 2.53px;
+height: 9.5px;
+left: 34.4px;
+top: 12.44px;
+
+font-family: 'Barlow';
+font-style: normal;
+font-weight: 700;
+font-size: 8.20478px;
+line-height: 10px;
+/* identical to box height */
+
+color: #FFCB20;
+
+transform: rotate(-3.74deg);
+
+
+/* T */
+
+position: absolute;
+width: 5.07px;
+height: 9.5px;
+left: 37.52px;
+top: 12.25px;
+
+font-family: 'Barlow';
+font-style: normal;
+font-weight: 700;
+font-size: 8.20478px;
+line-height: 10px;
+/* identical to box height */
+
+color: #FFCB20;
+
+transform: rotate(-1.74deg);
+
+
+/* Y */
+
+position: absolute;
+width: 5.07px;
+height: 9.5px;
+left: 42.53px;
+top: 12.28px;
+
+font-family: 'Barlow';
+font-style: normal;
+font-weight: 700;
+font-size: 8.20478px;
+line-height: 10px;
+/* identical to box height */
+
+color: #FFCB20;
+
+transform: rotate(0.81deg);
+
+
+/* S */
+
+position: absolute;
+width: 5.07px;
+height: 9.5px;
+left: 47.49px;
+top: 12.39px;
+
+font-family: 'Barlow';
+font-style: normal;
+font-weight: 700;
+font-size: 8.20478px;
+line-height: 10px;
+/* identical to box height */
+
+color: #FFCB20;
+
+transform: rotate(3.36deg);
+
+
+/* H */
+
+position: absolute;
+width: 5.7px;
+height: 9.5px;
+left: 52.19px;
+top: 12.73px;
+
+font-family: 'Barlow';
+font-style: normal;
+font-weight: 700;
+font-size: 8.20478px;
+line-height: 10px;
+/* identical to box height */
+
+color: #FFCB20;
+
+transform: rotate(5.92deg);
+
+
+/* I */
+
+position: absolute;
+width: 2.53px;
+height: 9.5px;
+left: 57.15px;
+top: 13.32px;
+
+font-family: 'Barlow';
+font-style: normal;
+font-weight: 700;
+font-size: 8.20478px;
+line-height: 10px;
+/* identical to box height */
+
+color: #FFCB20;
+
+transform: rotate(7.97deg);
+
+
+/* E */
+
+position: absolute;
+width: 5.07px;
+height: 9.5px;
+left: 59.92px;
+top: 13.76px;
+
+font-family: 'Barlow';
+font-style: normal;
+font-weight: 700;
+font-size: 8.20478px;
+line-height: 10px;
+/* identical to box height */
+
+color: #FFCB20;
+
+transform: rotate(9.96deg);
+
+
+/* L */
+
+position: absolute;
+width: 5.07px;
+height: 9.5px;
+left: 64.57px;
+top: 14.68px;
+
+font-family: 'Barlow';
+font-style: normal;
+font-weight: 700;
+font-size: 8.20478px;
+line-height: 10px;
+/* identical to box height */
+
+color: #FFCB20;
+
+transform: rotate(12.46deg);
+
+
+/* D */
+
+position: absolute;
+width: 5.07px;
+height: 9.5px;
+left: 69.17px;
+top: 15.81px;
+
+font-family: 'Barlow';
+font-style: normal;
+font-weight: 700;
+font-size: 8.20478px;
+line-height: 10px;
+/* identical to box height */
+
+color: #FFCB20;
+
+transform: rotate(15.01deg);
+
+
+/* Group 1261165450 */
+
+position: absolute;
+width: 9.14px;
+height: 9.14px;
+left: 70.07px;
+top: 83.15px;
+
+
+
+/* Ellipse 9237 */
+
+box-sizing: border-box;
+
+position: absolute;
+width: 9.14px;
+height: 9.14px;
+left: 70.07px;
+top: 83.15px;
+
+border: 0.588887px solid #EAB301;
+
+
+/* TM */
+
+position: absolute;
+width: 6.97px;
+height: 5.7px;
+left: 71.25px;
+top: 85.11px;
+
+font-family: 'Arial';
+font-style: normal;
+font-weight: 700;
+font-size: 4.74648px;
+line-height: 5px;
+/* identical to box height */
+
+color: #EAB301;
+
+
+
+/* Frame 2147225327 */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: flex-start;
+padding: 0px;
+gap: 6.52px;
+
+width: 366.87px;
+height: 73.51px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Frame 2147225316 */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: flex-start;
+padding: 0px;
+gap: 6.52px;
+
+width: 366.87px;
+height: 39.99px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* IdentityShield ’27 */
+
+width: 366.16px;
+height: 40px;
+
+font-family: 'Clash Grotesk';
+font-style: normal;
+font-weight: 500;
+font-size: 44.6275px;
+line-height: 90%;
+/* or 40px */
+display: flex;
+align-items: center;
+letter-spacing: 0.02em;
+
+color: #FFFFFF;
+
+transform: matrix(1, 0, -0.02, 1, 0, 0);
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Group 1261166927 */
+
+width: 229.14px;
+height: 27px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Powered by */
+
+position: absolute;
+width: 106px;
+height: 27px;
+left: 0px;
+top: 46.51px;
+
+font-family: 'Plus Jakarta Sans';
+font-style: normal;
+font-weight: 400;
+font-size: 17.9688px;
+line-height: 151%;
+/* or 27px */
+display: flex;
+align-items: center;
+letter-spacing: 0.02em;
+
+/* Dark Section/secondary text */
+color: #CAC9CE;
+
+
+
+/* Group 1 */
+
+position: absolute;
+width: 119.2px;
+height: 21.6px;
+left: 109.94px;
+top: 51.17px;
+
+
+
+/* Vector */
+
+position: absolute;
+left: 35.44%;
+right: 59.23%;
+top: 69.61%;
+bottom: 26.59%;
+
+background: #FFFFFF;
+
+
+/* Vector */
+
+position: absolute;
+left: 29.97%;
+right: 37.54%;
+top: 74.8%;
+bottom: 1%;
+
+background: #FFFFFF;
+
+
+/* Vector */
+
+position: absolute;
+left: 41.33%;
+right: 53.54%;
+top: 70.3%;
+bottom: 4.11%;
+
+background: #F7934D;
+
+
+/* Vector */
+
+position: absolute;
+left: 43.41%;
+right: 55.55%;
+top: 78.95%;
+bottom: 12.75%;
+
+background: #F7934D;
+
+
+/* Vector */
+
+position: absolute;
+left: 44.79%;
+right: 54.24%;
+top: 70.3%;
+bottom: 22.44%;
+
+background: #4D9965;
+
+
+/* Vector */
+
+position: absolute;
+left: 44.93%;
+right: 53.61%;
+top: 73.42%;
+bottom: 21.4%;
+
+background: #9BCE7A;
+
+
+/* Can your OTP be beaten? */
+
+width: 1215.44px;
+height: 232px;
+
+font-family: 'Neue Montreal';
+font-style: normal;
+font-weight: 500;
+font-size: 112px;
+line-height: 104%;
+/* or 116px */
+display: flex;
+align-items: center;
+
+color: #FFFFFF;
+
+transform: matrix(1, 0, -0.02, 1, 0, 0);
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* IdentityShield 2027 Answers */
+
+width: 1215.44px;
+height: 66px;
+
+font-family: 'Neue Montreal';
+font-style: normal;
+font-weight: 400;
+font-size: 55.6955px;
+line-height: 119%;
+/* or 66px */
+display: flex;
+align-items: center;
+letter-spacing: 0.02em;
+
+/* Text dark primary */
+color: #FFFFFF;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Frame 2147229590 */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 0px;
+gap: 22px;
+
+width: 787.86px;
+height: 63.8px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Frame 2147229555 */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 0px;
+gap: 15.84px;
+
+width: 297.66px;
+height: 39.6px;
+
+transform: rotate(-0.06deg);
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* calendar-2-line (1) 1 */
+
+width: 39.6px;
+height: 39.6px;
+
+transform: rotate(-0.06deg);
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Vector */
+
+position: absolute;
+left: 8.34%;
+right: 8.33%;
+top: 4.18%;
+bottom: 12.49%;
+
+background: #BBBAFF;
+transform: rotate(-0.06deg);
+
+
+/* 5th February */
+
+width: 242.22px;
+height: 28px;
+
+font-family: 'Neue Montreal';
+font-style: normal;
+font-weight: 700;
+font-size: 39.6px;
+line-height: 119%;
+/* or 47px */
+/* leading-trim and text-edge are draft CSS properties.
+
+Read more: https://drafts.csswg.org/css-inline-3/#leading-trim
+*/
+leading-trim: both;
+text-edge: cap;
+display: flex;
+align-items: center;
+letter-spacing: 0.02em;
+
+/* Text dark primary */
+color: #FFFFFF;
+
+transform: rotate(-0.06deg);
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 1;
+
+
+/* Line 3 */
+
+width: 63.8px;
+height: 0px;
+
+border: 0.652416px dashed #FFFFFF;
+transform: rotate(90deg);
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Frame 2147229556 */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 0px;
+gap: 15.84px;
+
+width: 446.16px;
+height: 39.6px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+flex-grow: 0;
+
+
+/* map-pin-line (1) 1 */
+
+width: 39.6px;
+height: 39.6px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Vector */
+
+position: absolute;
+left: 12.5%;
+right: 12.5%;
+top: 8.35%;
+bottom: 1.12%;
+
+background: #BBBAFF;
+
+
+/* Hyatt Regency,Pune */
+
+width: 390.72px;
+height: 28px;
+
+font-family: 'Neue Montreal';
+font-style: normal;
+font-weight: 700;
+font-size: 39.6px;
+line-height: 119%;
+/* or 47px */
+/* leading-trim and text-edge are draft CSS properties.
+
+Read more: https://drafts.csswg.org/css-inline-3/#leading-trim
+*/
+leading-trim: both;
+text-edge: cap;
+display: flex;
+align-items: center;
+letter-spacing: 0.02em;
+
+/* Text dark primary */
+color: #FFFFFF;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 1;
+
+
+/* Frame 2 */
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 22.2782px 39.7161px;
+gap: 12.04px;
+
+width: 433.63px;
+height: 91.75px;
+
+/* Primary Color */
+background: #4F41CC;
+box-shadow: 13.2387px 13.2387px 40.8433px rgba(0, 0, 0, 0.1);
+border-radius: 53.725px;
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Frame 2147223845 */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 0px;
+gap: 24.07px;
+
+width: 352px;
+height: 45px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Frame 1618873292 */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 0px;
+gap: 12.04px;
+
+width: 352px;
+height: 45px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Explore IdentifyShield'27 */
+
+width: 352px;
+height: 45px;
+
+font-family: 'Neue Montreal';
+font-style: normal;
+font-weight: 700;
+font-size: 29.7042px;
+line-height: 150%;
+/* identical to box height, or 45px */
+display: flex;
+align-items: center;
+text-align: center;
+letter-spacing: 0.02em;
+
+color: #FFFFFF;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
