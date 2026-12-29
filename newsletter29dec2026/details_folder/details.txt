@@ -1,0 +1,4166 @@
+/* Group 1562105631 */
+
+position: absolute;
+width: 1920px;
+height: 3420px;
+
+
+
+/* Frame 2147227827 */
+
+box-sizing: border-box;
+
+position: absolute;
+width: 1920px;
+height: 812px;
+
+background: #04035F;
+
+
+/* Audience-No-Podium 1 */
+
+position: absolute;
+width: 2616px;
+height: 871px;
+left: 0px;
+top: 0px;
+
+background: url(Audience-No-Podium.png);
+
+
+/* Rectangle 3471189 */
+
+position: absolute;
+width: 812px;
+height: 1923px;
+left: -3px;
+top: -2px;
+
+background: linear-gradient(180deg, #070140 0%, rgba(7, 1, 64, 0) 100%);
+transform: rotate(-90deg);
+
+
+/* Rectangle 3471190 */
+
+position: absolute;
+width: 812px;
+height: 1923px;
+left: -3px;
+top: -2px;
+
+background: linear-gradient(180deg, #070140 0%, rgba(7, 1, 64, 0) 100%);
+transform: rotate(-90deg);
+
+
+/* Frame 2147229601 */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+gap: 31px;
+
+position: absolute;
+width: 1215.44px;
+height: 659.72px;
+left: 71px;
+top: 84px;
+
+
+
+/* Frame 2147229593 */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+gap: 24px;
+
+width: 1215.44px;
+height: 442.17px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Frame 2147229592 */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+gap: 21px;
+
+width: 1215.44px;
+height: 352.17px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Frame 2147225314 */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: flex-end;
+padding: 0px;
+gap: 41.56px;
+
+width: 465.99px;
+height: 99.2px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Frame 2147223878 */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 0px;
+gap: 13.21px;
+
+width: 465.99px;
+height: 99.2px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Group 1261166923 */
+
+width: 85.91px;
+height: 99.2px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Group 1261166919 */
+
+position: absolute;
+width: 85.91px;
+height: 99.2px;
+left: 0px;
+top: 0px;
+
+
+
+/* Group 1261165451 */
+
+position: absolute;
+width: 85.91px;
+height: 99.2px;
+left: 0px;
+top: 0px;
+
+
+
+/* Group 1261162543 */
+
+position: absolute;
+width: 85.91px;
+height: 99.2px;
+left: 0px;
+top: 0px;
+
+
+
+/* Subtract */
+
+position: absolute;
+width: 80.87px;
+height: 12.74px;
+left: 2.59px;
+top: 52.97px;
+
+background: #E6BE2F;
+border: 5.59417px solid #F7C723;
+
+
+/* Ellipse 8736 */
+
+position: absolute;
+width: 80.87px;
+height: 14.22px;
+left: 2.59px;
+top: 51.48px;
+
+background: rgba(217, 217, 217, 0.4);
+
+
+/* Ellipse 8737 */
+
+position: absolute;
+width: 61.25px;
+height: 11.54px;
+left: 12.45px;
+top: 50.59px;
+
+background: #D9D9D9;
+
+
+/* Polygon 188 */
+
+box-sizing: border-box;
+
+position: absolute;
+width: 85.91px;
+height: 99.2px;
+left: 0px;
+top: 0px;
+
+background: #162051;
+border: 2.4863px solid #FFCB20;
+
+
+/* Subtract */
+
+position: absolute;
+width: 80.87px;
+height: 12.74px;
+left: 2.59px;
+top: 52.97px;
+
+background: #E6BE2F;
+border: 3.10787px solid #172455;
+
+
+/* Ellipse 8736 */
+
+position: absolute;
+width: 80.87px;
+height: 14.22px;
+left: 2.59px;
+top: 51.48px;
+
+background: rgba(217, 217, 217, 0.4);
+
+
+/* Ellipse 8737 */
+
+position: absolute;
+width: 61.25px;
+height: 11.54px;
+left: 12.45px;
+top: 50.59px;
+
+background: #D9D9D9;
+
+
+/* Star 9 */
+
+position: absolute;
+width: 5.65px;
+height: 5.65px;
+left: 75.11px;
+top: 20.11px;
+
+background: #528DD9;
+border-radius: 0.123818px;
+transform: rotate(15deg);
+
+
+/* Star 10 */
+
+position: absolute;
+width: 5.65px;
+height: 5.65px;
+left: 4.66px;
+top: 20.11px;
+
+background: #528DD9;
+border-radius: 0.123818px;
+transform: matrix(-0.97, 0.26, 0.26, 0.97, 0, 0);
+
+
+/* Mask group */
+
+position: absolute;
+width: 76.34px;
+height: 73.64px;
+left: 4.83px;
+top: 20.12px;
+
+
+
+/* Polygon 185 */
+
+box-sizing: border-box;
+
+position: absolute;
+width: 76.34px;
+height: 73.64px;
+left: 4.83px;
+top: 20.12px;
+
+background: #F25822;
+
+
+/* Group 1261162537 */
+
+position: absolute;
+width: 158.33px;
+height: 159.64px;
+left: -36.33px;
+top: 13.66px;
+
+
+
+/* Ellipse 8735 */
+
+position: absolute;
+width: 158.33px;
+height: 158.08px;
+left: -36.33px;
+top: 15.21px;
+
+background: #1F4B7A;
+
+
+/* Ellipse 8734 */
+
+position: absolute;
+width: 112.18px;
+height: 111.93px;
+left: -13.25px;
+top: 38.28px;
+
+background: #295C9E;
+
+
+/* Ellipse 8733 */
+
+position: absolute;
+width: 76.83px;
+height: 76.59px;
+left: 4.41px;
+top: 55.95px;
+
+background: #497AC0;
+
+
+/* Ellipse 8732 */
+
+position: absolute;
+width: 39.03px;
+height: 38.78px;
+left: 23.32px;
+top: 74.85px;
+
+background: #528DD9;
+
+
+/* Subtract */
+
+position: absolute;
+width: 22.34px;
+height: 3.51px;
+left: 31.67px;
+top: 13.66px;
+
+background: #D9D9D9;
+
+
+/* Ellipse 8736 */
+
+position: absolute;
+width: 22.34px;
+height: 3.93px;
+left: 31.67px;
+top: 13.24px;
+
+background: rgba(217, 217, 217, 0.4);
+
+
+/* Ellipse 8737 */
+
+position: absolute;
+width: 16.94px;
+height: 3.19px;
+left: 34.38px;
+top: 12.99px;
+
+background: #D9D9D9;
+
+
+/* Star 11 */
+
+position: absolute;
+width: 5.65px;
+height: 5.65px;
+left: 9.96px;
+top: 33.27px;
+
+background: #FFE8BF;
+border-radius: 0.123818px;
+transform: matrix(-1, 0, 0, 1, 0, 0);
+
+
+/* Star 12 */
+
+position: absolute;
+width: 4.79px;
+height: 4.79px;
+left: 60.63px;
+top: 69.34px;
+
+background: #FFE8BF;
+border-radius: 0.123818px;
+transform: matrix(-1, 0, 0, 1, 0, 0);
+
+
+/* Subtract */
+
+position: absolute;
+width: 80.87px;
+height: 12.74px;
+left: 2.59px;
+top: 53.02px;
+
+background: #FFE8BF;
+
+
+/* Ellipse 8736 */
+
+position: absolute;
+width: 80.87px;
+height: 14.22px;
+left: 2.59px;
+top: 51.54px;
+
+background: rgba(217, 217, 217, 0.4);
+
+
+/* Ellipse 8737 */
+
+position: absolute;
+width: 61.25px;
+height: 11.54px;
+left: 12.45px;
+top: 50.66px;
+
+background: #D9D9D9;
+
+
+/* Subtract */
+
+position: absolute;
+width: 44.95px;
+height: 44.67px;
+left: 20.52px;
+top: 31.72px;
+
+background: #FFE8BF;
+
+
+/* Group */
+
+position: absolute;
+width: 66.09px;
+height: 14.05px;
+left: 10.44px;
+top: 12.26px;
+
+
+
+/* I */
+
+position: absolute;
+width: 2.53px;
+height: 9.5px;
+left: 10.44px;
+top: 16.18px;
+
+font-family: 'Barlow';
+font-style: normal;
+font-weight: 700;
+font-size: 8.20478px;
+line-height: 10px;
+/* identical to box height */
+
+color: #FFCB20;
+
+transform: rotate(-15.57deg);
+
+
+/* D */
+
+position: absolute;
+width: 5.07px;
+height: 9.5px;
+left: 13.46px;
+top: 14.84px;
+
+font-family: 'Barlow';
+font-style: normal;
+font-weight: 700;
+font-size: 8.20478px;
+line-height: 10px;
+/* identical to box height */
+
+color: #FFCB20;
+
+transform: rotate(-13.51deg);
+
+
+/* E */
+
+position: absolute;
+width: 5.07px;
+height: 9.5px;
+left: 18.7px;
+top: 13.83px;
+
+font-family: 'Barlow';
+font-style: normal;
+font-weight: 700;
+font-size: 8.20478px;
+line-height: 10px;
+/* identical to box height */
+
+color: #FFCB20;
+
+transform: rotate(-10.96deg);
+
+
+/* N */
+
+position: absolute;
+width: 5.7px;
+height: 9.5px;
+left: 23.75px;
+top: 13.02px;
+
+font-family: 'Barlow';
+font-style: normal;
+font-weight: 700;
+font-size: 8.20478px;
+line-height: 10px;
+/* identical to box height */
+
+color: #FFCB20;
+
+transform: rotate(-8.35deg);
+
+
+/* T */
+
+position: absolute;
+width: 5.07px;
+height: 9.5px;
+left: 29.33px;
+top: 12.56px;
+
+font-family: 'Barlow';
+font-style: normal;
+font-weight: 700;
+font-size: 8.20478px;
+line-height: 10px;
+/* identical to box height */
+
+color: #FFCB20;
+
+transform: rotate(-5.73deg);
+
+
+/* I */
+
+position: absolute;
+width: 2.53px;
+height: 9.5px;
+left: 34.4px;
+top: 12.44px;
+
+font-family: 'Barlow';
+font-style: normal;
+font-weight: 700;
+font-size: 8.20478px;
+line-height: 10px;
+/* identical to box height */
+
+color: #FFCB20;
+
+transform: rotate(-3.74deg);
+
+
+/* T */
+
+position: absolute;
+width: 5.07px;
+height: 9.5px;
+left: 37.52px;
+top: 12.25px;
+
+font-family: 'Barlow';
+font-style: normal;
+font-weight: 700;
+font-size: 8.20478px;
+line-height: 10px;
+/* identical to box height */
+
+color: #FFCB20;
+
+transform: rotate(-1.74deg);
+
+
+/* Y */
+
+position: absolute;
+width: 5.07px;
+height: 9.5px;
+left: 42.53px;
+top: 12.28px;
+
+font-family: 'Barlow';
+font-style: normal;
+font-weight: 700;
+font-size: 8.20478px;
+line-height: 10px;
+/* identical to box height */
+
+color: #FFCB20;
+
+transform: rotate(0.81deg);
+
+
+/* S */
+
+position: absolute;
+width: 5.07px;
+height: 9.5px;
+left: 47.49px;
+top: 12.39px;
+
+font-family: 'Barlow';
+font-style: normal;
+font-weight: 700;
+font-size: 8.20478px;
+line-height: 10px;
+/* identical to box height */
+
+color: #FFCB20;
+
+transform: rotate(3.36deg);
+
+
+/* H */
+
+position: absolute;
+width: 5.7px;
+height: 9.5px;
+left: 52.19px;
+top: 12.73px;
+
+font-family: 'Barlow';
+font-style: normal;
+font-weight: 700;
+font-size: 8.20478px;
+line-height: 10px;
+/* identical to box height */
+
+color: #FFCB20;
+
+transform: rotate(5.92deg);
+
+
+/* I */
+
+position: absolute;
+width: 2.53px;
+height: 9.5px;
+left: 57.15px;
+top: 13.32px;
+
+font-family: 'Barlow';
+font-style: normal;
+font-weight: 700;
+font-size: 8.20478px;
+line-height: 10px;
+/* identical to box height */
+
+color: #FFCB20;
+
+transform: rotate(7.97deg);
+
+
+/* E */
+
+position: absolute;
+width: 5.07px;
+height: 9.5px;
+left: 59.92px;
+top: 13.76px;
+
+font-family: 'Barlow';
+font-style: normal;
+font-weight: 700;
+font-size: 8.20478px;
+line-height: 10px;
+/* identical to box height */
+
+color: #FFCB20;
+
+transform: rotate(9.96deg);
+
+
+/* L */
+
+position: absolute;
+width: 5.07px;
+height: 9.5px;
+left: 64.57px;
+top: 14.68px;
+
+font-family: 'Barlow';
+font-style: normal;
+font-weight: 700;
+font-size: 8.20478px;
+line-height: 10px;
+/* identical to box height */
+
+color: #FFCB20;
+
+transform: rotate(12.46deg);
+
+
+/* D */
+
+position: absolute;
+width: 5.07px;
+height: 9.5px;
+left: 69.17px;
+top: 15.81px;
+
+font-family: 'Barlow';
+font-style: normal;
+font-weight: 700;
+font-size: 8.20478px;
+line-height: 10px;
+/* identical to box height */
+
+color: #FFCB20;
+
+transform: rotate(15.01deg);
+
+
+/* Group 1261165450 */
+
+position: absolute;
+width: 9.14px;
+height: 9.14px;
+left: 70.07px;
+top: 83.15px;
+
+
+
+/* Ellipse 9237 */
+
+box-sizing: border-box;
+
+position: absolute;
+width: 9.14px;
+height: 9.14px;
+left: 70.07px;
+top: 83.15px;
+
+border: 0.588887px solid #EAB301;
+
+
+/* TM */
+
+position: absolute;
+width: 6.97px;
+height: 5.7px;
+left: 71.25px;
+top: 85.11px;
+
+font-family: 'Arial';
+font-style: normal;
+font-weight: 700;
+font-size: 4.74648px;
+line-height: 5px;
+/* identical to box height */
+
+color: #EAB301;
+
+
+
+/* Frame 2147225327 */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: flex-start;
+padding: 0px;
+gap: 6.52px;
+
+width: 366.87px;
+height: 73.51px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Frame 2147225316 */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: flex-start;
+padding: 0px;
+gap: 6.52px;
+
+width: 366.87px;
+height: 39.99px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* IdentityShield ’27 */
+
+width: 366.16px;
+height: 40px;
+
+font-family: 'Clash Grotesk';
+font-style: normal;
+font-weight: 500;
+font-size: 44.6275px;
+line-height: 90%;
+/* or 40px */
+display: flex;
+align-items: center;
+letter-spacing: 0.02em;
+
+color: #FFFFFF;
+
+transform: matrix(1, 0, -0.02, 1, 0, 0);
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Group 1261166927 */
+
+width: 229.14px;
+height: 27px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Powered by */
+
+position: absolute;
+width: 106px;
+height: 27px;
+left: 0px;
+top: 46.51px;
+
+font-family: 'Plus Jakarta Sans';
+font-style: normal;
+font-weight: 400;
+font-size: 17.9688px;
+line-height: 151%;
+/* or 27px */
+display: flex;
+align-items: center;
+letter-spacing: 0.02em;
+
+/* Dark Section/secondary text */
+color: #CAC9CE;
+
+
+
+/* Group 1 */
+
+position: absolute;
+width: 119.2px;
+height: 21.6px;
+left: 109.94px;
+top: 51.17px;
+
+
+
+/* Vector */
+
+position: absolute;
+left: 35.44%;
+right: 59.23%;
+top: 69.61%;
+bottom: 26.59%;
+
+background: #FFFFFF;
+
+
+/* Vector */
+
+position: absolute;
+left: 29.97%;
+right: 37.54%;
+top: 74.8%;
+bottom: 1%;
+
+background: #FFFFFF;
+
+
+/* Vector */
+
+position: absolute;
+left: 41.33%;
+right: 53.54%;
+top: 70.3%;
+bottom: 4.11%;
+
+background: #F7934D;
+
+
+/* Vector */
+
+position: absolute;
+left: 43.41%;
+right: 55.55%;
+top: 78.95%;
+bottom: 12.75%;
+
+background: #F7934D;
+
+
+/* Vector */
+
+position: absolute;
+left: 44.79%;
+right: 54.24%;
+top: 70.3%;
+bottom: 22.44%;
+
+background: #4D9965;
+
+
+/* Vector */
+
+position: absolute;
+left: 44.93%;
+right: 53.61%;
+top: 73.42%;
+bottom: 21.4%;
+
+background: #9BCE7A;
+
+
+/* Can your OTP be beaten? */
+
+width: 1215.44px;
+height: 232px;
+
+font-family: 'Neue Montreal';
+font-style: normal;
+font-weight: 500;
+font-size: 112px;
+line-height: 104%;
+/* or 116px */
+display: flex;
+align-items: center;
+
+color: #FFFFFF;
+
+transform: matrix(1, 0, -0.02, 1, 0, 0);
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* IdentityShield 2027 Answers */
+
+width: 1215.44px;
+height: 66px;
+
+font-family: 'Neue Montreal';
+font-style: normal;
+font-weight: 400;
+font-size: 55.6955px;
+line-height: 119%;
+/* or 66px */
+display: flex;
+align-items: center;
+letter-spacing: 0.02em;
+
+/* Text dark primary */
+color: #FFFFFF;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Frame 2147229590 */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 0px;
+gap: 22px;
+
+width: 787.86px;
+height: 63.8px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Frame 2147229555 */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 0px;
+gap: 15.84px;
+
+width: 297.66px;
+height: 39.6px;
+
+transform: rotate(-0.06deg);
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* calendar-2-line (1) 1 */
+
+width: 39.6px;
+height: 39.6px;
+
+transform: rotate(-0.06deg);
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Vector */
+
+position: absolute;
+left: 8.34%;
+right: 8.33%;
+top: 4.18%;
+bottom: 12.49%;
+
+background: #BBBAFF;
+transform: rotate(-0.06deg);
+
+
+/* 5th February */
+
+width: 242.22px;
+height: 28px;
+
+font-family: 'Neue Montreal';
+font-style: normal;
+font-weight: 700;
+font-size: 39.6px;
+line-height: 119%;
+/* or 47px */
+/* leading-trim and text-edge are draft CSS properties.
+
+Read more: https://drafts.csswg.org/css-inline-3/#leading-trim
+*/
+leading-trim: both;
+text-edge: cap;
+display: flex;
+align-items: center;
+letter-spacing: 0.02em;
+
+/* Text dark primary */
+color: #FFFFFF;
+
+transform: rotate(-0.06deg);
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 1;
+
+
+/* Line 3 */
+
+width: 63.8px;
+height: 0px;
+
+border: 0.652416px dashed #FFFFFF;
+transform: rotate(90deg);
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Frame 2147229556 */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 0px;
+gap: 15.84px;
+
+width: 446.16px;
+height: 39.6px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+flex-grow: 0;
+
+
+/* map-pin-line (1) 1 */
+
+width: 39.6px;
+height: 39.6px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Vector */
+
+position: absolute;
+left: 12.5%;
+right: 12.5%;
+top: 8.35%;
+bottom: 1.12%;
+
+background: #BBBAFF;
+
+
+/* Hyatt Regency,Pune */
+
+width: 390.72px;
+height: 28px;
+
+font-family: 'Neue Montreal';
+font-style: normal;
+font-weight: 700;
+font-size: 39.6px;
+line-height: 119%;
+/* or 47px */
+/* leading-trim and text-edge are draft CSS properties.
+
+Read more: https://drafts.csswg.org/css-inline-3/#leading-trim
+*/
+leading-trim: both;
+text-edge: cap;
+display: flex;
+align-items: center;
+letter-spacing: 0.02em;
+
+/* Text dark primary */
+color: #FFFFFF;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 1;
+
+
+/* Frame 2 */
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 22.2782px 39.7161px;
+gap: 12.04px;
+
+width: 433.63px;
+height: 91.75px;
+
+/* Primary Color */
+background: #4F41CC;
+box-shadow: 13.2387px 13.2387px 40.8433px rgba(0, 0, 0, 0.1);
+border-radius: 53.725px;
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Frame 2147223845 */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 0px;
+gap: 24.07px;
+
+width: 352px;
+height: 45px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Frame 1618873292 */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 0px;
+gap: 12.04px;
+
+width: 352px;
+height: 45px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Explore IdentifyShield'27 */
+
+width: 352px;
+height: 45px;
+
+font-family: 'Neue Montreal';
+font-style: normal;
+font-weight: 700;
+font-size: 29.7042px;
+line-height: 150%;
+/* identical to box height, or 45px */
+display: flex;
+align-items: center;
+text-align: center;
+letter-spacing: 0.02em;
+
+color: #FFFFFF;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Group 1562105601 */
+
+position: absolute;
+width: 472.58px;
+height: 976.54px;
+left: 1308px;
+top: 100px;
+
+
+
+/* Group 1261166995 */
+
+position: absolute;
+width: 472.58px;
+height: 976.54px;
+left: 1308px;
+top: 100px;
+
+
+
+/* iPhone-Air */
+
+position: absolute;
+left: 68.12%;
+right: 7.26%;
+top: 12.32%;
+bottom: -32.58%;
+
+background: url(aed2103a-7f13-43fc-ab4d-127a40a3d3ad_iPhone-Air.png);
+
+
+/* Frame 2147229591 */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+gap: 15.36px;
+
+position: absolute;
+width: 396.26px;
+height: 562.14px;
+left: 1345.74px;
+top: 222.3px;
+
+
+
+/* Container */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 21.5026px 24.5744px 23.0385px;
+
+width: 396.26px;
+height: 188.92px;
+
+background: #FFFFFF;
+border-radius: 23.0385px;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Container */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+
+width: 347.11px;
+height: 32.25px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* One-time password */
+
+width: 248.05px;
+height: 32.25px;
+
+font-family: 'Inter Tight';
+font-size: 25.3424px;
+line-height: 32px;
+/* identical to box height, or 127% */
+letter-spacing: 0.15359px;
+
+color: #020217;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Text */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+
+width: 347.11px;
+height: 79.87px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* 408173 */
+
+width: 265.71px;
+height: 79.87px;
+
+font-family: 'Inter Tight';
+font-size: 64.5078px;
+line-height: 80px;
+/* identical to box height, or 124% */
+letter-spacing: 4.6077px;
+
+color: #4F41CC;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Do not share it with anyone. */
+
+width: 318.7px;
+height: 32.25px;
+
+font-family: 'Inter Tight';
+font-size: 23.8065px;
+line-height: 32px;
+/* identical to box height, or 135% */
+letter-spacing: 0.15359px;
+
+color: #5A586F;
+
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+flex-grow: 0;
+
+
+/* Container */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 21.5026px 24.5744px 23.0385px;
+
+width: 396.26px;
+height: 109.05px;
+
+background: #FFFFFF;
+border-radius: 23.0385px;
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Container */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+
+width: 347.11px;
+height: 32.25px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* OTP verified */
+
+width: 155.13px;
+height: 32.25px;
+
+font-family: 'Inter Tight';
+font-size: 25.3424px;
+line-height: 32px;
+/* identical to box height, or 127% */
+letter-spacing: 0.15359px;
+
+color: #020217;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Container */
+
+width: 347.11px;
+height: 32.25px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Your code was accepted. */
+
+position: absolute;
+width: 287.98px;
+height: 32.25px;
+left: 0px;
+top: -0.31px;
+
+font-family: 'Inter Tight';
+font-size: 23.8065px;
+line-height: 32px;
+/* identical to box height, or 135% */
+letter-spacing: 0.15359px;
+
+color: #5A586F;
+
+
+
+/* Container */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 21.5026px 24.5744px 23.0385px;
+
+width: 396.26px;
+height: 109.05px;
+
+background: #FFFFFF;
+border-radius: 23.0385px;
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Container */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+
+width: 347.11px;
+height: 32.25px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Transfer approved */
+
+width: 231.15px;
+height: 32.25px;
+
+font-family: 'Inter Tight';
+font-size: 25.3424px;
+line-height: 32px;
+/* identical to box height, or 127% */
+letter-spacing: 0.15359px;
+
+color: #020217;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Money has left your account. */
+
+width: 330.99px;
+height: 32.25px;
+
+font-family: 'Inter Tight';
+font-size: 23.8065px;
+line-height: 32px;
+/* identical to box height, or 135% */
+letter-spacing: 0.15359px;
+
+color: #5A586F;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Container */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 21.5026px 24.5744px 23.0385px;
+
+width: 396.26px;
+height: 109.05px;
+
+background: #4F41CC;
+border-radius: 23.0385px;
+
+/* Inside auto layout */
+flex: none;
+order: 3;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Container */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+
+width: 347.11px;
+height: 32.25px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Wasn’t you? */
+
+width: 153.59px;
+height: 32.25px;
+
+font-family: 'Inter Tight';
+font-size: 25.3424px;
+line-height: 32px;
+/* identical to box height, or 127% */
+letter-spacing: 0.15359px;
+
+color: #FFFFFF;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Someone just beat your OTP. */
+
+width: 331.75px;
+height: 32.25px;
+
+font-family: 'Inter Tight';
+font-size: 23.8065px;
+line-height: 32px;
+/* identical to box height, or 135% */
+letter-spacing: 0.15359px;
+
+color: #DEDBFB;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* 1st Email */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+
+position: absolute;
+width: 1920px;
+height: 2608px;
+
+/* Text light primary */
+background: #020217;
+
+
+/* Frame 2147225365 */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 40px 80px;
+gap: 20px;
+
+width: 1920px;
+height: 220px;
+
+background: #FFFFFF;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Hi {{First Name}}, */
+
+width: 1760px;
+height: 57px;
+
+font-family: 'Neue Montreal';
+font-style: normal;
+font-weight: 400;
+font-size: 38px;
+line-height: 150%;
+/* identical to box height, or 57px */
+display: flex;
+align-items: center;
+letter-spacing: 0.02em;
+
+/* Text light secondary */
+color: #48485E;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* In 2026, attackers targeted India's money and data. */
+
+width: 1760px;
+height: 63px;
+
+font-family: 'Neue Montreal';
+font-style: normal;
+font-weight: 500;
+font-size: 42px;
+line-height: 150%;
+/* identical to box height, or 63px */
+display: flex;
+align-items: center;
+letter-spacing: 0.02em;
+
+/* Text light primary */
+color: #020217;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Frame 2147225354 */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+padding: 80px;
+gap: 80px;
+
+width: 1920px;
+height: 860px;
+
+background: #F1F1F9;
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Frame 2147225447 */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+gap: 40px;
+
+width: 1760px;
+height: 700px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Frame 2147225448 */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+gap: 40px;
+
+width: 1760px;
+height: 700px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Frame 2147225446 */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+gap: 40px;
+
+width: 1760px;
+height: 540px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Frame 2147225444 */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+gap: 40px;
+
+width: 1760px;
+height: 540px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Frame 2147229594 */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: flex-start;
+padding: 0px;
+gap: 40px;
+
+width: 1760px;
+height: 540px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Frame 2147225442 */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: flex-start;
+padding: 0px;
+gap: 60px;
+
+width: 860px;
+height: 540px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Frame 2147225440 */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+gap: 60px;
+
+width: 860px;
+height: 540px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Frame 2147225353 */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+padding: 60px 80px;
+gap: 31px;
+
+width: 860px;
+height: 540px;
+
+background: #FFFFFF;
+border: 1px solid #D2D5DC;
+border-radius: 40px;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Frame 2147225441 */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 0px;
+gap: 22px;
+
+width: 700px;
+height: 134px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Frame 2147225440 */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+
+width: 700px;
+height: 134px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* The money */
+
+width: 707px;
+height: 51px;
+
+font-family: 'Neue Montreal';
+font-style: normal;
+font-weight: 500;
+font-size: 34px;
+line-height: 150%;
+/* identical to box height, or 51px */
+display: flex;
+align-items: center;
+letter-spacing: 0.02em;
+
+/* Text light primary */
+color: #020217;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* ₹92.54 crore */
+
+width: 700px;
+height: 83px;
+
+font-family: 'Neue Montreal';
+font-style: normal;
+font-weight: 700;
+font-size: 55px;
+line-height: 150%;
+/* identical to box height, or 82px */
+display: flex;
+align-items: center;
+letter-spacing: 0.02em;
+
+/* Primary Color */
+color: #4F41CC;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* at Bank of Maharashtra, ₹92.54 crore moved through 1,113 unauthorized transactions in four days, with police pointing to tampered approval roles and OTP controls. Much of it has since been recovered. */
+
+width: 730px;
+height: 255px;
+
+font-family: 'Neue Montreal';
+font-style: normal;
+font-weight: 400;
+font-size: 34px;
+line-height: 150%;
+/* or 51px */
+display: flex;
+align-items: center;
+letter-spacing: 0.02em;
+text-transform: lowercase;
+
+/* Text light secondary */
+color: #48485E;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Frame 2147225443 */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: flex-start;
+padding: 0px;
+gap: 60px;
+
+width: 860px;
+height: 532px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Frame 2147225440 */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+gap: 60px;
+
+width: 860px;
+height: 532px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Frame 2147225353 */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 60px 80px;
+gap: 31px;
+
+width: 860px;
+height: 540px;
+
+background: #FFFFFF;
+border: 1px solid #D2D5DC;
+border-radius: 40px;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Frame 2147225441 */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 0px;
+gap: 22px;
+
+width: 700px;
+height: 134px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Frame 2147225440 */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+
+width: 700px;
+height: 134px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* The Data */
+
+width: 707px;
+height: 51px;
+
+font-family: 'Neue Montreal';
+font-style: normal;
+font-weight: 500;
+font-size: 34px;
+line-height: 150%;
+/* identical to box height, or 51px */
+display: flex;
+align-items: center;
+letter-spacing: 0.02em;
+
+/* Text light primary */
+color: #020217;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* 630 GB */
+
+width: 700px;
+height: 83px;
+
+font-family: 'Neue Montreal';
+font-style: normal;
+font-weight: 700;
+font-size: 55px;
+line-height: 150%;
+/* identical to box height, or 82px */
+display: flex;
+align-items: center;
+letter-spacing: 0.02em;
+
+/* Primary Color */
+color: #4F41CC;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* at Tata Electronics, a ransomware group claimed it walked away with 630 GB of files after a cyber incident hit the company. */
+
+width: 730px;
+height: 153px;
+
+font-family: 'Neue Montreal';
+font-style: normal;
+font-weight: 400;
+font-size: 34px;
+line-height: 150%;
+/* or 51px */
+display: flex;
+align-items: center;
+letter-spacing: 0.02em;
+text-transform: lowercase;
+
+/* Text light secondary */
+color: #48485E;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* One is a bank. The other builds electronics. Both show what is at stake when someone gets where they should never be: your funds, your files, and your customers' trust. */
+
+width: 1760px;
+height: 120px;
+
+font-family: 'Neue Montreal';
+font-style: normal;
+font-weight: 500;
+font-size: 40px;
+line-height: 150%;
+/* or 60px */
+display: flex;
+align-items: center;
+letter-spacing: 0.02em;
+
+/* Text light primary */
+color: #020217;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Frame 2147225354 */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+padding: 60px 80px;
+gap: 80px;
+
+width: 1920px;
+height: 405px;
+
+background: #FFFFFF;
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+flex-grow: 0;
+
+
+/* Frame 2147229600 */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: space-between;
+align-items: center;
+padding: 0px;
+gap: 25px;
+
+width: 1615px;
+height: 285px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Frame 2147229599 */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+gap: 24px;
+
+width: 795px;
+height: 174px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* But how do these attacks happen, and what can your organization do differently to stop them? */
+
+width: 795px;
+height: 174px;
+
+font-family: 'Neue Montreal';
+font-style: normal;
+font-weight: 500;
+font-size: 48px;
+line-height: 120%;
+/* or 58px */
+display: flex;
+align-items: center;
+letter-spacing: 0.02em;
+
+/* Text light primary */
+color: #020217;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Mark your presence at IdentityShield 2027 to map the anatomy of today’s most pressing identity, AI, and privacy attacks, understand how they exploit security gaps, and examine what it takes to stay ahead. */
+
+width: 795px;
+height: 285px;
+
+font-family: 'Neue Montreal';
+font-style: normal;
+font-weight: 400;
+font-size: 38px;
+line-height: 150%;
+/* or 57px */
+display: flex;
+align-items: center;
+letter-spacing: 0.02em;
+
+/* Text light secondary */
+color: #48485E;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Frame 2147225408 */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+gap: 60px;
+
+width: 1920px;
+height: 545px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 3;
+flex-grow: 0;
+
+
+/* Frame 2147225354 */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 60px 80px;
+gap: 80px;
+
+width: 1920px;
+height: 545px;
+
+background: #FFFFFF;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Frame 2147229597 */
+
+width: 1760px;
+height: 425px;
+
+background: #F4F4FD;
+border-radius: 34px;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Group 1562105602 */
+
+position: absolute;
+width: 429.78px;
+height: 537.96px;
+left: 1233px;
+top: 46px;
+
+transform: rotate(2.85deg);
+
+
+/* Frame 2147229596 */
+
+position: absolute;
+width: 378.73px;
+height: 498.7px;
+left: 1235.01px;
+top: 50.33px;
+
+background: #CBCBFF;
+border-radius: 20.8205px;
+transform: rotate(8.97deg);
+
+
+/* Frame 2147229595 */
+
+position: absolute;
+width: 378.73px;
+height: 498.7px;
+left: 1243.85px;
+top: 46.44px;
+
+/* Text light primary */
+background: #020217;
+border-radius: 20.8205px;
+transform: rotate(2.85deg);
+
+
+/* Frame 2147225314 */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: flex-end;
+padding: 0px;
+gap: 16.09px;
+
+position: absolute;
+width: 180.37px;
+height: 38.4px;
+left: 41.28px;
+top: 28.71px;
+
+transform: rotate(2.85deg);
+
+
+/* Frame 2147223878 */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 0px;
+gap: 5.11px;
+
+width: 180.37px;
+height: 38.4px;
+
+transform: rotate(2.85deg);
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Group 1261166923 */
+
+width: 33.25px;
+height: 38.4px;
+
+transform: rotate(2.85deg);
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Group 1261166919 */
+
+position: absolute;
+width: 33.25px;
+height: 38.4px;
+left: 0px;
+top: 0px;
+
+transform: rotate(2.85deg);
+
+
+/* Group 1261165451 */
+
+position: absolute;
+width: 33.25px;
+height: 38.4px;
+left: 0px;
+top: 0px;
+
+transform: rotate(2.85deg);
+
+
+/* Group 1261162543 */
+
+position: absolute;
+width: 33.25px;
+height: 38.4px;
+left: 0px;
+top: 0px;
+
+transform: rotate(2.85deg);
+
+
+/* Subtract */
+
+position: absolute;
+width: 31.3px;
+height: 4.93px;
+left: 1.64px;
+top: 20.52px;
+
+background: #E6BE2F;
+border: 2.16517px solid #F7C723;
+transform: rotate(2.85deg);
+
+
+/* Ellipse 8736 */
+
+position: absolute;
+width: 31.3px;
+height: 5.5px;
+left: 1.64px;
+top: 19.95px;
+
+background: rgba(217, 217, 217, 0.4);
+transform: rotate(2.85deg);
+
+
+/* Ellipse 8737 */
+
+position: absolute;
+width: 23.71px;
+height: 4.46px;
+left: 5.52px;
+top: 19.8px;
+
+background: #D9D9D9;
+transform: rotate(2.85deg);
+
+
+/* Polygon 188 */
+
+box-sizing: border-box;
+
+position: absolute;
+width: 33.25px;
+height: 38.4px;
+left: 0px;
+top: 0px;
+
+background: #162051;
+border: 0.962299px solid #FFCB20;
+transform: rotate(2.85deg);
+
+
+/* Subtract */
+
+position: absolute;
+width: 31.3px;
+height: 4.93px;
+left: 1.64px;
+top: 20.52px;
+
+background: #E6BE2F;
+border: 1.20287px solid #172455;
+transform: rotate(2.85deg);
+
+
+/* Ellipse 8736 */
+
+position: absolute;
+width: 31.3px;
+height: 5.5px;
+left: 1.64px;
+top: 19.95px;
+
+background: rgba(217, 217, 217, 0.4);
+transform: rotate(2.85deg);
+
+
+/* Ellipse 8737 */
+
+position: absolute;
+width: 23.71px;
+height: 4.46px;
+left: 5.52px;
+top: 19.8px;
+
+background: #D9D9D9;
+transform: rotate(2.85deg);
+
+
+/* Star 9 */
+
+position: absolute;
+width: 2.19px;
+height: 2.19px;
+left: 30.45px;
+top: 9.24px;
+
+background: #528DD9;
+border-radius: 0.0479225px;
+transform: rotate(17.85deg);
+
+
+/* Star 10 */
+
+position: absolute;
+width: 2.19px;
+height: 2.19px;
+left: 3.29px;
+top: 7.96px;
+
+background: #528DD9;
+border-radius: 0.0479225px;
+transform: matrix(-0.98, 0.21, 0.21, 0.98, 0, 0);
+
+
+/* Mask group */
+
+position: absolute;
+width: 29.55px;
+height: 28.5px;
+left: 1.97px;
+top: 7.88px;
+
+transform: rotate(2.85deg);
+
+
+/* Polygon 185 */
+
+box-sizing: border-box;
+
+position: absolute;
+width: 29.55px;
+height: 28.5px;
+left: 1.97px;
+top: 7.88px;
+
+background: #F25822;
+transform: rotate(2.85deg);
+
+
+/* Group 1261162537 */
+
+position: absolute;
+width: 61.28px;
+height: 61.79px;
+left: -15.47px;
+top: 4.58px;
+
+transform: rotate(2.85deg);
+
+
+/* Ellipse 8735 */
+
+position: absolute;
+width: 61.28px;
+height: 61.18px;
+left: -15.47px;
+top: 5.18px;
+
+background: #1F4B7A;
+transform: rotate(2.85deg);
+
+
+/* Ellipse 8734 */
+
+position: absolute;
+width: 43.42px;
+height: 43.32px;
+left: -6.1px;
+top: 14.55px;
+
+background: #295C9E;
+transform: rotate(2.85deg);
+
+
+/* Ellipse 8733 */
+
+position: absolute;
+width: 29.74px;
+height: 29.64px;
+left: 1.07px;
+top: 21.72px;
+
+background: #497AC0;
+transform: rotate(2.85deg);
+
+
+/* Ellipse 8732 */
+
+position: absolute;
+width: 15.11px;
+height: 15.01px;
+left: 8.73px;
+top: 29.39px;
+
+background: #528DD9;
+transform: rotate(2.85deg);
+
+
+/* Subtract */
+
+position: absolute;
+width: 8.65px;
+height: 1.36px;
+left: 13.81px;
+top: 5.88px;
+
+background: #D9D9D9;
+transform: rotate(2.85deg);
+
+
+/* Ellipse 8736 */
+
+position: absolute;
+width: 8.65px;
+height: 1.52px;
+left: 13.81px;
+top: 5.73px;
+
+background: rgba(217, 217, 217, 0.4);
+transform: rotate(2.85deg);
+
+
+/* Ellipse 8737 */
+
+position: absolute;
+width: 6.56px;
+height: 1.24px;
+left: 14.88px;
+top: 5.68px;
+
+background: #D9D9D9;
+transform: rotate(2.85deg);
+
+
+/* Star 11 */
+
+position: absolute;
+width: 2.19px;
+height: 2.19px;
+left: 5.01px;
+top: 13.06px;
+
+background: #FFE8BF;
+border-radius: 0.0479225px;
+transform: matrix(-1, -0.05, -0.05, 1, 0, 0);
+
+
+/* Star 12 */
+
+position: absolute;
+width: 1.85px;
+height: 1.85px;
+left: 23.92px;
+top: 27.97px;
+
+background: #FFE8BF;
+border-radius: 0.0479225px;
+transform: matrix(-1, -0.05, -0.05, 1, 0, 0);
+
+
+/* Subtract */
+
+position: absolute;
+width: 31.3px;
+height: 4.93px;
+left: 1.64px;
+top: 20.55px;
+
+background: #FFE8BF;
+transform: rotate(2.85deg);
+
+
+/* Ellipse 8736 */
+
+position: absolute;
+width: 31.3px;
+height: 5.5px;
+left: 1.64px;
+top: 19.98px;
+
+background: rgba(217, 217, 217, 0.4);
+transform: rotate(2.85deg);
+
+
+/* Ellipse 8737 */
+
+position: absolute;
+width: 23.71px;
+height: 4.46px;
+left: 5.52px;
+top: 19.82px;
+
+background: #D9D9D9;
+transform: rotate(2.85deg);
+
+
+/* Subtract */
+
+position: absolute;
+width: 17.4px;
+height: 17.29px;
+left: 8.37px;
+top: 12.65px;
+
+background: #FFE8BF;
+transform: rotate(2.85deg);
+
+
+/* Group */
+
+position: absolute;
+width: 25.58px;
+height: 5.44px;
+left: 5.44px;
+top: 4.94px;
+
+transform: rotate(2.85deg);
+
+
+/* I */
+
+position: absolute;
+width: 0.98px;
+height: 3.68px;
+left: 5.62px;
+top: 6.5px;
+
+font-family: 'Barlow';
+font-style: normal;
+font-weight: 700;
+font-size: 3.17559px;
+line-height: 4px;
+/* identical to box height */
+
+color: #FFCB20;
+
+transform: rotate(-12.72deg);
+
+
+/* D */
+
+position: absolute;
+width: 1.96px;
+height: 3.68px;
+left: 6.8px;
+top: 6.09px;
+
+font-family: 'Barlow';
+font-style: normal;
+font-weight: 700;
+font-size: 3.17559px;
+line-height: 4px;
+/* identical to box height */
+
+color: #FFCB20;
+
+transform: rotate(-10.67deg);
+
+
+/* E */
+
+position: absolute;
+width: 1.96px;
+height: 3.68px;
+left: 8.85px;
+top: 5.8px;
+
+font-family: 'Barlow';
+font-style: normal;
+font-weight: 700;
+font-size: 3.17559px;
+line-height: 4px;
+/* identical to box height */
+
+color: #FFCB20;
+
+transform: rotate(-8.12deg);
+
+
+/* N */
+
+position: absolute;
+width: 2.21px;
+height: 3.68px;
+left: 10.82px;
+top: 5.6px;
+
+font-family: 'Barlow';
+font-style: normal;
+font-weight: 700;
+font-size: 3.17559px;
+line-height: 4px;
+/* identical to box height */
+
+color: #FFCB20;
+
+transform: rotate(-5.5deg);
+
+
+/* T */
+
+position: absolute;
+width: 1.96px;
+height: 3.68px;
+left: 12.99px;
+top: 5.52px;
+
+font-family: 'Barlow';
+font-style: normal;
+font-weight: 700;
+font-size: 3.17559px;
+line-height: 4px;
+/* identical to box height */
+
+color: #FFCB20;
+
+transform: rotate(-2.88deg);
+
+
+/* I */
+
+position: absolute;
+width: 0.98px;
+height: 3.68px;
+left: 14.96px;
+top: 5.52px;
+
+font-family: 'Barlow';
+font-style: normal;
+font-weight: 700;
+font-size: 3.17559px;
+line-height: 4px;
+/* identical to box height */
+
+color: #FFCB20;
+
+transform: rotate(-0.89deg);
+
+
+/* T */
+
+position: absolute;
+width: 1.96px;
+height: 3.68px;
+left: 16.1px;
+top: 5.52px;
+
+font-family: 'Barlow';
+font-style: normal;
+font-weight: 700;
+font-size: 3.17559px;
+line-height: 4px;
+/* identical to box height */
+
+color: #FFCB20;
+
+transform: rotate(1.1deg);
+
+
+/* Y */
+
+position: absolute;
+width: 1.96px;
+height: 3.68px;
+left: 17.92px;
+top: 5.57px;
+
+font-family: 'Barlow';
+font-style: normal;
+font-weight: 700;
+font-size: 3.17559px;
+line-height: 4px;
+/* identical to box height */
+
+color: #FFCB20;
+
+transform: rotate(3.65deg);
+
+
+/* S */
+
+position: absolute;
+width: 1.96px;
+height: 3.68px;
+left: 19.84px;
+top: 5.71px;
+
+font-family: 'Barlow';
+font-style: normal;
+font-weight: 700;
+font-size: 3.17559px;
+line-height: 4px;
+/* identical to box height */
+
+color: #FFCB20;
+
+transform: rotate(6.21deg);
+
+
+/* H */
+
+position: absolute;
+width: 2.21px;
+height: 3.68px;
+left: 21.65px;
+top: 5.94px;
+
+font-family: 'Barlow';
+font-style: normal;
+font-weight: 700;
+font-size: 3.17559px;
+line-height: 4px;
+/* identical to box height */
+
+color: #FFCB20;
+
+transform: rotate(8.76deg);
+
+
+/* I */
+
+position: absolute;
+width: 0.98px;
+height: 3.68px;
+left: 23.56px;
+top: 6.27px;
+
+font-family: 'Barlow';
+font-style: normal;
+font-weight: 700;
+font-size: 3.17559px;
+line-height: 4px;
+/* identical to box height */
+
+color: #FFCB20;
+
+transform: rotate(10.82deg);
+
+
+/* E */
+
+position: absolute;
+width: 1.96px;
+height: 3.68px;
+left: 24.62px;
+top: 6.5px;
+
+font-family: 'Barlow';
+font-style: normal;
+font-weight: 700;
+font-size: 3.17559px;
+line-height: 4px;
+/* identical to box height */
+
+color: #FFCB20;
+
+transform: rotate(12.81deg);
+
+
+/* L */
+
+position: absolute;
+width: 1.96px;
+height: 3.68px;
+left: 26.4px;
+top: 6.95px;
+
+font-family: 'Barlow';
+font-style: normal;
+font-weight: 700;
+font-size: 3.17559px;
+line-height: 4px;
+/* identical to box height */
+
+color: #FFCB20;
+
+transform: rotate(15.3deg);
+
+
+/* D */
+
+position: absolute;
+width: 1.96px;
+height: 3.68px;
+left: 28.17px;
+top: 7.49px;
+
+font-family: 'Barlow';
+font-style: normal;
+font-weight: 700;
+font-size: 3.17559px;
+line-height: 4px;
+/* identical to box height */
+
+color: #FFCB20;
+
+transform: rotate(17.85deg);
+
+
+/* Group 1261165450 */
+
+position: absolute;
+width: 3.54px;
+height: 3.54px;
+left: 27.21px;
+top: 33.48px;
+
+transform: rotate(2.85deg);
+
+
+/* Ellipse 9237 */
+
+box-sizing: border-box;
+
+position: absolute;
+width: 3.54px;
+height: 3.54px;
+left: 27.21px;
+top: 33.48px;
+
+border: 0.227924px solid #EAB301;
+transform: rotate(2.85deg);
+
+
+/* TM */
+
+position: absolute;
+width: 2.7px;
+height: 2.21px;
+left: 27.7px;
+top: 34.27px;
+
+font-family: 'Arial';
+font-style: normal;
+font-weight: 700;
+font-size: 1.83708px;
+line-height: 2px;
+/* identical to box height */
+
+color: #EAB301;
+
+transform: rotate(2.85deg);
+
+
+/* Frame 2147225327 */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: flex-start;
+padding: 0px;
+gap: 2.52px;
+
+width: 142px;
+height: 29.52px;
+
+transform: rotate(2.85deg);
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Frame 2147225316 */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: flex-start;
+padding: 0px;
+gap: 2.52px;
+
+width: 142px;
+height: 16px;
+
+transform: rotate(2.85deg);
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* IdentityShield ’27 */
+
+width: 141.72px;
+height: 16px;
+
+font-family: 'Clash Grotesk';
+font-style: normal;
+font-weight: 500;
+font-size: 17.2727px;
+line-height: 90%;
+/* identical to box height, or 16px */
+display: flex;
+align-items: center;
+letter-spacing: 0.02em;
+
+color: #FFFFFF;
+
+transform: matrix(1, 0.05, -0.07, 1, 0, 0);
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Group 1261166927 */
+
+width: 88.68px;
+height: 11px;
+
+transform: rotate(2.85deg);
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Powered by */
+
+position: absolute;
+width: 41px;
+height: 11px;
+left: 0px;
+top: 18.5px;
+
+font-family: 'Plus Jakarta Sans';
+font-style: normal;
+font-weight: 400;
+font-size: 6.95465px;
+line-height: 151%;
+/* identical to box height, or 11px */
+display: flex;
+align-items: center;
+letter-spacing: 0.02em;
+
+/* Dark Section/secondary text */
+color: #CAC9CE;
+
+transform: rotate(2.85deg);
+
+
+/* Group 1 */
+
+position: absolute;
+width: 46.14px;
+height: 8.37px;
+left: 42.54px;
+top: 22.41px;
+
+transform: rotate(2.85deg);
+
+
+/* Vector */
+
+position: absolute;
+left: 35.68%;
+right: 58.98%;
+top: 77.25%;
+bottom: 19.08%;
+
+background: #FFFFFF;
+transform: rotate(2.85deg);
+
+
+/* Vector */
+
+position: absolute;
+left: 29.96%;
+right: 37.55%;
+top: 80.93%;
+bottom: -4.26%;
+
+background: #FFFFFF;
+transform: rotate(2.85deg);
+
+
+/* Vector */
+
+position: absolute;
+left: 41.34%;
+right: 53.54%;
+top: 79.32%;
+bottom: -3.98%;
+
+background: #F7934D;
+transform: rotate(2.85deg);
+
+
+/* Vector */
+
+position: absolute;
+left: 43.5%;
+right: 55.46%;
+top: 88.13%;
+bottom: 3.87%;
+
+background: #F7934D;
+transform: rotate(2.85deg);
+
+
+/* Vector */
+
+position: absolute;
+left: 44.98%;
+right: 54.05%;
+top: 80.16%;
+bottom: 12.84%;
+
+background: #4D9965;
+transform: rotate(2.85deg);
+
+
+/* Vector */
+
+position: absolute;
+left: 45.11%;
+right: 53.44%;
+top: 83.18%;
+bottom: 11.82%;
+
+background: #9BCE7A;
+transform: rotate(2.85deg);
+
+
+/* ThreatReport */
+
+position: absolute;
+width: 187px;
+height: 112px;
+left: 33.93px;
+top: 102.98px;
+
+font-family: 'Neue Montreal';
+font-style: normal;
+font-weight: 500;
+font-size: 60.4786px;
+line-height: 93%;
+/* or 56px */
+display: flex;
+align-items: center;
+letter-spacing: 0.02em;
+
+color: #FFFFFF;
+
+transform: rotate(2.85deg);
+
+
+/* Group 1562105603 */
+
+position: absolute;
+width: 325.56px;
+height: 232.81px;
+left: 30.83px;
+top: 169.32px;
+
+transform: rotate(2.85deg);
+
+
+/* Rectangle 34624607 */
+
+position: absolute;
+width: 27.45px;
+height: 94.64px;
+left: 30.83px;
+top: 307.32px;
+
+/* Primary Color */
+background: #4F41CC;
+transform: rotate(2.85deg);
+
+
+/* Rectangle 34624608 */
+
+position: absolute;
+width: 27.45px;
+height: 112.62px;
+left: 63.92px;
+top: 291.01px;
+
+/* Primary Color */
+background: #4F41CC;
+opacity: 0.5;
+transform: rotate(2.85deg);
+
+
+/* Rectangle 34624609 */
+
+position: absolute;
+width: 27.45px;
+height: 72.87px;
+left: 97px;
+top: 332.35px;
+
+/* Primary Color */
+background: #4F41CC;
+opacity: 0.35;
+transform: rotate(2.85deg);
+
+
+/* Rectangle 34624610 */
+
+position: absolute;
+width: 27.45px;
+height: 134.39px;
+left: 130.08px;
+top: 272.55px;
+
+/* Primary Color */
+background: #4F41CC;
+opacity: 0.4;
+transform: rotate(2.85deg);
+
+
+/* Rectangle 34624611 */
+
+position: absolute;
+width: 27.45px;
+height: 94.64px;
+left: 163.17px;
+top: 313.9px;
+
+/* Primary Color */
+background: #4F41CC;
+opacity: 0.6;
+transform: rotate(2.85deg);
+
+
+/* Rectangle 34624612 */
+
+position: absolute;
+width: 27.45px;
+height: 129.65px;
+left: 196.25px;
+top: 280.57px;
+
+/* Primary Color */
+background: #4F41CC;
+opacity: 0.9;
+transform: rotate(2.85deg);
+
+
+/* Rectangle 34624613 */
+
+position: absolute;
+width: 27.45px;
+height: 79.5px;
+left: 229.33px;
+top: 332.31px;
+
+/* Primary Color */
+background: #4F41CC;
+opacity: 0.8;
+transform: rotate(2.85deg);
+
+
+/* Rectangle 34624614 */
+
+position: absolute;
+width: 27.45px;
+height: 183.6px;
+left: 262.41px;
+top: 229.98px;
+
+/* Primary Color */
+background: #4F41CC;
+opacity: 0.4;
+transform: rotate(2.85deg);
+
+
+/* Rectangle 34624615 */
+
+position: absolute;
+width: 27.45px;
+height: 150.48px;
+left: 295.5px;
+top: 264.71px;
+
+/* Primary Color */
+background: #4F41CC;
+opacity: 0.9;
+transform: rotate(2.85deg);
+
+
+/* Rectangle 34624616 */
+
+position: absolute;
+width: 27.45px;
+height: 232.81px;
+left: 328.58px;
+top: 184.12px;
+
+/* Primary Color */
+background: #4F41CC;
+opacity: 0.5;
+transform: rotate(2.85deg);
+
+
+/* Frame 2147227822 */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+gap: 10px;
+
+position: absolute;
+width: 1054px;
+height: 244px;
+left: 60px;
+top: 95px;
+
+
+
+/* Frame 2147225383 */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+gap: 18px;
+
+width: 1054px;
+height: 244px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Be among the first to deep-dive into our exclusive threat report */
+
+width: 1054px;
+height: 112px;
+
+font-family: 'Neue Montreal';
+font-style: normal;
+font-weight: 500;
+font-size: 48px;
+line-height: 116%;
+/* or 56px */
+display: flex;
+align-items: center;
+letter-spacing: 0.02em;
+
+/* Text light primary */
+color: #020217;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Frame 2147225353 */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+gap: 31px;
+
+width: 1054px;
+height: 114px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Frame 2147225352 */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+gap: 20px;
+
+width: 1054px;
+height: 114px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Revealing emerging attack patterns, critical vulnerabilities, and strategies to strengthen your organization’s defenses. */
+
+width: 1054px;
+height: 114px;
+
+font-family: 'Neue Montreal';
+font-style: normal;
+font-weight: 400;
+font-size: 38px;
+line-height: 150%;
+/* or 57px */
+display: flex;
+align-items: center;
+letter-spacing: 0.02em;
+
+/* Text light secondary */
+color: #48485E;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Frame 2147225354 */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 20px 80px;
+gap: 80px;
+
+width: 1920px;
+height: 254px;
+
+background: #FFFFFF;
+
+/* Inside auto layout */
+flex: none;
+order: 4;
+flex-grow: 0;
+
+
+/* Frame 2147227824 */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: space-between;
+align-items: center;
+padding: 41px 60px;
+gap: 36px;
+
+width: 1760px;
+height: 214px;
+
+/* Text light primary */
+background: #020217;
+border-radius: 34px;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Frame 2147229598 */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: flex-start;
+padding: 0px;
+
+width: 986px;
+height: 132px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Frame 2147229590 */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 0px;
+gap: 27.52px;
+
+width: 985.55px;
+height: 72px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Frame 2147229555 */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 0px;
+gap: 19.81px;
+
+width: 372.35px;
+height: 49.54px;
+
+transform: rotate(-0.06deg);
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* calendar-2-line (1) 1 */
+
+width: 49.54px;
+height: 49.54px;
+
+transform: rotate(-0.06deg);
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Vector */
+
+position: absolute;
+left: 8.33%;
+right: 8.34%;
+top: 4.17%;
+bottom: 12.5%;
+
+background: #BBBAFF;
+transform: rotate(-0.06deg);
+
+
+/* 5th February */
+
+width: 303px;
+height: 35px;
+
+font-family: 'Neue Montreal';
+font-style: normal;
+font-weight: 700;
+font-size: 49.536px;
+line-height: 119%;
+/* or 59px */
+/* leading-trim and text-edge are draft CSS properties.
+
+Read more: https://drafts.csswg.org/css-inline-3/#leading-trim
+*/
+leading-trim: both;
+text-edge: cap;
+display: flex;
+align-items: center;
+letter-spacing: 0.02em;
+
+/* Text dark primary */
+color: #FFFFFF;
+
+transform: rotate(-0.06deg);
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 1;
+
+
+/* Line 3 */
+
+width: 72px;
+height: 0px;
+
+border: 0.816113px solid #FFFFFF;
+transform: rotate(90deg);
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Frame 2147229556 */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 0px;
+gap: 19.81px;
+
+width: 558.11px;
+height: 49.54px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+flex-grow: 0;
+
+
+/* map-pin-line (1) 1 */
+
+width: 49.54px;
+height: 49.54px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Vector */
+
+position: absolute;
+left: 12.5%;
+right: 12.5%;
+top: 8.33%;
+bottom: 1.14%;
+
+background: #BBBAFF;
+
+
+/* Hyatt Regency,Pune */
+
+width: 488.76px;
+height: 35px;
+
+font-family: 'Neue Montreal';
+font-style: normal;
+font-weight: 700;
+font-size: 49.536px;
+line-height: 119%;
+/* or 59px */
+/* leading-trim and text-edge are draft CSS properties.
+
+Read more: https://drafts.csswg.org/css-inline-3/#leading-trim
+*/
+leading-trim: both;
+text-edge: cap;
+display: flex;
+align-items: center;
+letter-spacing: 0.02em;
+
+/* Text dark primary */
+color: #FFFFFF;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 1;
+
+
+/* Hands-on training: February 3–4 */
+
+width: 986px;
+height: 60px;
+
+font-family: 'Neue Montreal';
+font-style: normal;
+font-weight: 500;
+font-size: 40px;
+line-height: 150%;
+/* identical to box height, or 60px */
+display: flex;
+align-items: center;
+letter-spacing: 0.02em;
+
+/* Text dark secondary */
+color: #BEBECA;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Frame 2 */
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 24px 51.3427px;
+gap: 15.56px;
+
+width: 342.52px;
+height: 108.84px;
+
+/* Primary Color */
+background: #4F41CC;
+box-shadow: 17.1142px 17.1142px 52.8px rgba(0, 0, 0, 0.1);
+border-radius: 69.4527px;
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Frame 2147223845 */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 0px;
+gap: 31.12px;
+
+width: 237px;
+height: 58px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Frame 1618873292 */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 0px;
+gap: 15.56px;
+
+width: 237px;
+height: 58px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Save my seat */
+
+width: 237px;
+height: 58px;
+
+font-family: 'Neue Montreal';
+font-style: normal;
+font-weight: 700;
+font-size: 38.4px;
+line-height: 150%;
+/* identical to box height, or 58px */
+display: flex;
+align-items: center;
+text-align: center;
+letter-spacing: 0.02em;
+
+color: #FFFFFF;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Frame 2147225365 */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 60px 80px;
+gap: 30px;
+
+width: 1920px;
+height: 324px;
+
+background: #FFFFFF;
+
+/* Inside auto layout */
+flex: none;
+order: 5;
+flex-grow: 0;
+
+
+/* Answer it before an attacker does. */
+
+width: 1760px;
+height: 60px;
+
+font-family: 'Neue Montreal';
+font-style: normal;
+font-weight: 500;
+font-size: 40px;
+line-height: 150%;
+/* identical to box height, or 60px */
+display: flex;
+align-items: center;
+letter-spacing: 0.02em;
+
+/* Text light primary */
+color: #020217;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Best, [Team IdentityShield] */
+
+width: 1760px;
+height: 114px;
+
+font-family: 'Neue Montreal';
+font-style: normal;
+font-weight: 400;
+font-size: 38px;
+line-height: 150%;
+/* or 57px */
+display: flex;
+align-items: center;
+letter-spacing: 0.02em;
+
+/* Text light secondary */
+color: #48485E;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+align-self: stretch;
+flex-grow: 0;
